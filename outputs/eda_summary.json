@@ -1,0 +1,79 @@
+{
+  "n_rows": 20000,
+  "n_legit": 19714,
+  "n_fraud": 286,
+  "fraud_rate": 0.0143,
+  "total_volume_usd": 1729030.34,
+  "fraud_volume_usd": 87909.58,
+  "merchant_fraud_rates_pct": {
+    "grocery": 0.54,
+    "dining": 0.86,
+    "utilities": 0.94,
+    "electronics": 1.98,
+    "travel": 2.47,
+    "luxury_retail": 2.89,
+    "crypto_gaming": 4.52
+  },
+  "feature_comparison": {
+    "transaction_amount": {
+      "legit_mean": 83.25,
+      "fraud_mean": 307.38,
+      "legit_median": 59.36,
+      "fraud_median": 206.91
+    },
+    "customer_avg_amount": {
+      "legit_mean": 70.51,
+      "fraud_mean": 69.37,
+      "legit_median": 60.29,
+      "fraud_median": 58.62
+    },
+    "amount_to_avg_ratio": {
+      "legit_mean": 1.18,
+      "fraud_mean": 4.48,
+      "legit_median": 0.97,
+      "fraud_median": 3.99
+    },
+    "transaction_hour": {
+      "legit_mean": 13.3,
+      "fraud_mean": 10.73,
+      "legit_median": 13.0,
+      "fraud_median": 11.0
+    },
+    "tx_count_24h": {
+      "legit_mean": 3.11,
+      "fraud_mean": 6.25,
+      "legit_median": 3.0,
+      "fraud_median": 4.0
+    },
+    "distance_from_home_km": {
+      "legit_mean": 188.41,
+      "fraud_mean": 1706.81,
+      "legit_median": 13.6,
+      "fraud_median": 60.5
+    },
+    "account_age_days": {
+      "legit_mean": 1608.04,
+      "fraud_mean": 1689.27,
+      "legit_median": 1602.0,
+      "fraud_median": 1765.0
+    },
+    "is_international": {
+      "legit_mean": 0.07,
+      "fraud_mean": 0.39,
+      "legit_median": 0.0,
+      "fraud_median": 0.0
+    },
+    "is_card_present": {
+      "legit_mean": 0.68,
+      "fraud_mean": 0.18,
+      "legit_median": 1.0,
+      "fraud_median": 0.0
+    },
+    "device_trust_score": {
+      "legit_mean": 83.77,
+      "fraud_mean": 49.06,
+      "legit_median": 84.3,
+      "fraud_median": 43.6
+    }
+  }
+}

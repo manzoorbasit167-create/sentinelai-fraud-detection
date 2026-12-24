@@ -1,0 +1,9 @@
+[project]
+name = "fraud-detection-aiml"
+version = "1.0.0"
+description = "Intelligent Financial Fraud Detection & Explainable Risk Scoring System (BCA AI/ML Project)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
